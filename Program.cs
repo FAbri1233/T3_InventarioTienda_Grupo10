@@ -80,15 +80,17 @@ class Program
                 else
                 {
                     Console.WriteLine("=== LISTA DE PRODUCTOS ===");
+
+                    for (int i = 0; i < cantidadProductos; i++)
+                    {
+                         Console.WriteLine("Codigo: " + codigos[i]);
+                         Console.WriteLine("Nombre: " + nombres[i]);
+                         Console.WriteLine("Precio: " + precios[i]);
+                         Console.WriteLine("Stock: " + stock[i]);
+                         Console.WriteLine("--------------------------");
+                    }
                 }
-                for (int i = 0; i < cantidadProductos; i++)
-                {
-                    Console.WriteLine("Codigo: " + codigos[i]);
-                    Console.WriteLine("Nombre: " + nombres[i]);
-                    Console.WriteLine("Precio: " + precios[i]);
-                    Console.WriteLine("Stock: " + stock[i]);
-                    Console.WriteLine("--------------------------");
-                }
+                
             }
             else if (opcion == 9)
             {
