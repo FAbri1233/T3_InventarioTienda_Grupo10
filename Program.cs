@@ -4,6 +4,13 @@ class Program
 {
     static void Main()
     {
+        // Arrays del inventario
+        string[] codigos = new string[100];
+        string[] nombres = new string[100];
+        double[] precios = new double[100];
+        int[] stock = new int[100];
+
+        int cantidadProductos = 0;
         int opcion = 0;
 
         do
@@ -22,13 +29,66 @@ class Program
 
             opcion = int.Parse(Console.ReadLine());
 
+            // Aquí irán las opciones
             if (opcion == 1)
             {
-                Console.WriteLine("Registrar producto");
+                if (cantidadProductos < 100)
+                {
+                     Console.Write("Ingrese codigo del producto: ");
+                     codigos[cantidadProductos] = Console.ReadLine();
+                     while (codigos[cantidadProductos] == "")
+                    {
+                        Console.Write("El codigo no puede estar vacio. Ingrese codigo: ");
+                        codigos[cantidadProductos] = Console.ReadLine();
+                    }
+                    Console.Write("Ingrese nombre del producto: ");
+                    nombres[cantidadProductos] = Console.ReadLine();
+
+                    Console.Write("Ingrese precio del producto: ");
+                    precios[cantidadProductos] = double.Parse(Console.ReadLine());
+
+                    while (precios[cantidadProductos] < 0)
+                    {
+                        Console.Write("El precio no puede ser negativo. Ingrese precio: ");
+                        precios[cantidadProductos] = double.Parse(Console.ReadLine());
+                    }
+
+                    Console.Write("Ingrese stock del producto: ");
+                    stock[cantidadProductos] = int.Parse(Console.ReadLine());
+                    
+                    while (stock[cantidadProductos] < 0)
+                    {
+                        Console.Write("El stock no puede ser negativo. Ingrese stock: ");
+                        stock[cantidadProductos] = int.Parse(Console.ReadLine());
+                    }
+                    
+                    cantidadProductos++;
+
+                    Console.WriteLine("Producto registrado correctamente.");
+                }
+                else
+                {
+                    Console.WriteLine("No se pueden registrar mas productos.");
+                }
             }
             else if (opcion == 2)
             {
-                Console.WriteLine("Mostrar productos");
+                if (cantidadProductos == 0)
+                {
+                    Console.WriteLine("No hay productos registrados.");
+                }
+                else
+                {
+                    Console.WriteLine("=== LISTA DE PRODUCTOS ===");
+                }
+                for (int i = 0; i < cantidadProductos; i++)
+                {
+                    Console.WriteLine("Codigo: " + codigos[i]);
+                    Console.WriteLine("Nombre: " + nombres[i]);
+                    Console.WriteLine("Precio: " + precios[i]);
+                    Console.WriteLine("Stock: " + stock[i]);
+                    Console.WriteLine("--------------------------");
+                }
             }
             else if (opcion == 9)
             {
@@ -39,8 +99,6 @@ class Program
                 Console.WriteLine("Opcion aun no implementada");
             }
 
-            Console.WriteLine();
-        }
-        while (opcion != 9);
+        } while (opcion != 9);
     }
 }

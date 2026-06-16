@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("T3_InventarioTienda_Grupo10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8082fb61678d2615956fc3abf0045dce0d16bd59")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46c4c77302eca61a45c947e8612105042a46c0f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("T3_InventarioTienda_Grupo10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("T3_InventarioTienda_Grupo10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
