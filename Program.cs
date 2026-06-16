@@ -92,6 +92,33 @@ class Program
                 }
                 
             }
+            else if (opcion == 3)
+            {
+                System.Console.WriteLine("ingrese el codigo del producto a buscar:");
+                string codigoBuscado = Console.ReadLine();
+                int indiceEncontrado = -1;
+                for (int i = 0; i < cantidadProductos ; i++)
+                {
+                    if (codigos[i]==codigoBuscado)
+                    {
+                        indiceEncontrado = i;
+                        break;
+                    }
+                }
+                if (indiceEncontrado != -1)
+                {
+                    System.Console.WriteLine("=== Producto Encontrado ===");
+                    System.Console.WriteLine(" Codigo: " + codigos[indiceEncontrado]);
+                    System.Console.WriteLine(" Nombre: " + nombres[indiceEncontrado]);
+                    System.Console.WriteLine(" Precio: " + precios[indiceEncontrado]);
+                    System.Console.WriteLine(" Stock: " + stock[indiceEncontrado]);
+                    System.Console.WriteLine("---------------------------");
+                }
+                else
+                {
+                    System.Console.WriteLine("Producto no encontrado");
+                }
+            }
             else if (opcion == 9)
             {
                 Console.WriteLine("Saliendo del sistema...");
