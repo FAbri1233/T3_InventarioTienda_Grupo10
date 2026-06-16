@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Runtime.Serialization.Formatters;
 
 class Program
 {
@@ -117,6 +118,103 @@ class Program
                 else
                 {
                     System.Console.WriteLine("Producto no encontrado");
+                }
+            }
+            else if (opcion == 4)
+            {
+                System.Console.WriteLine("Ingrese el codigo del producto a modificar: ");
+                string codigoBuscado = Console.ReadLine();
+                int indiceEncontrado = -1;
+                
+                for (int i = 0; i < cantidadProductos; i++)
+                {
+                    if (codigos[i] == codigoBuscado)
+                    {
+                        indiceEncontrado = i;
+                        break;
+                    }
+                }
+                if (indiceEncontrado != -1)
+                {
+                    System.Console.WriteLine("Producto encontrado: " + nombres[indiceEncontrado]);
+                    nombres[indiceEncontrado] = Console.ReadLine();
+                    Console.Write("Ingrese nuevo nombre del producto: ");
+                    nombres[indiceEncontrado] = Console.ReadLine();
+
+                    Console.Write("Ingrese nuevo precio del producto: ");
+                    precios[indiceEncontrado] = double.Parse(Console.ReadLine());
+                    while (precios[indiceEncontrado] < 0)
+                    {
+                        Console.Write("El precio no puede ser negativo. Ingrese precio: ");
+                        precios[indiceEncontrado] = double.Parse(Console.ReadLine());
+                    }
+                    Console.Write("Ingrese nuevo stock del producto: ");
+                    stock[indiceEncontrado] = int.Parse(Console.ReadLine());
+                    while (stock[indiceEncontrado] < 0)
+                    {
+                        Console.Write("El stock no puede ser negativo. Ingrese stock: ");
+                        stock[indiceEncontrado] = int.Parse(Console.ReadLine());
+                    }
+
+                    Console.WriteLine("Producto modificado correctamente.");
+                }
+                    else
+                    {
+                    Console.WriteLine("Producto no encontrado. No se puede modificar.");
+                    }
+                
+            }
+            else if (opcion == 5)
+            {
+                if (cantidadProductos < 100)
+                {
+                    Console.Write("Ingrese la posicion donde desea insertar (0 a " + cantidadProductos + "): ");
+                    int posicion = int.Parse(Console.ReadLine());
+
+                    if (posicion >= 0 && posicion <= cantidadProductos)
+                    {
+                        for (int i = cantidadProductos; i > posicion; i--)
+                        {
+                            codigos[i] = codigos[i - 1];
+                            nombres[i] = nombres[i - 1];
+                            precios[i] = precios[i - 1];
+                            stock[i] = stock[i - 1];
+                        }
+                        Console.Write("Ingrese codigo del producto a insertar: ");
+                        codigos[posicion] = Console.ReadLine();
+                        while (codigos[posicion] == "")
+                        {
+                            Console.Write("El codigo no puede estar vacio. Ingrese codigo: ");
+                            codigos[posicion] = Console.ReadLine();
+                        }
+                        Console.Write("Ingrese nombre del producto a insertar: ");
+                        nombres[posicion] = Console.ReadLine();
+
+                        Console.Write("Ingrese precio del producto a insertar: ");
+                        precios[posicion] = double.Parse(Console.ReadLine());
+                        while (precios[posicion] < 0)
+                        {
+                            Console.Write("El precio no puede ser negativo. Ingrese precio: ");
+                            precios[posicion] = double.Parse(Console.ReadLine());
+                        }
+                        Console.Write("Ingrese stock del producto a insertar: ");
+                        stock[posicion] = int.Parse(Console.ReadLine());
+                        while (stock[posicion] < 0)
+                        {
+                            Console.Write("El stock no puede ser negativo. Ingrese stock: ");
+                            stock[posicion] = int.Parse(Console.ReadLine());
+                        }
+                        cantidadProductos++;
+                        Console.WriteLine("Producto insertado correctamente en la posicion " + posicion + ".");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Posicion fuera de rango permitido.");
+                    }
+                }
+                else
+                {
+                    Console.WriteLine("No se pueden insertar mas productos. Capacidad maxima alcanzada.");
                 }
             }
             else if (opcion == 9)
