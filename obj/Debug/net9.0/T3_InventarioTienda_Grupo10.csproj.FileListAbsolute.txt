@@ -1,0 +1,15 @@
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\bin\Debug\net9.0\T3_InventarioTienda_Grupo10.exe
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\bin\Debug\net9.0\T3_InventarioTienda_Grupo10.deps.json
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\bin\Debug\net9.0\T3_InventarioTienda_Grupo10.runtimeconfig.json
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\bin\Debug\net9.0\T3_InventarioTienda_Grupo10.dll
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\bin\Debug\net9.0\T3_InventarioTienda_Grupo10.pdb
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.GeneratedMSBuildEditorConfig.editorconfig
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.AssemblyInfoInputs.cache
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.AssemblyInfo.cs
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.csproj.CoreCompileInputs.cache
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.sourcelink.json
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.dll
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\refint\T3_InventarioTienda_Grupo10.dll
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.pdb
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\T3_InventarioTienda_Grupo10.genruntimeconfig.cache
+C:\FDA\T3\C#\T3_InventarioTienda_Grupo10\obj\Debug\net9.0\ref\T3_InventarioTienda_Grupo10.dll
